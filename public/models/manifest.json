@@ -1,0 +1,280 @@
+{
+  "generatedAt": "2026-12-15T08:50:10.020Z",
+  "pipeline": "gltf-transform (dedup + weld + meshopt simplify + webp<=1024 + prune + draco)",
+  "totalCharacters": 4,
+  "totalAnimations": 11,
+  "characters": [
+    {
+      "id": "santa",
+      "name": "Santa Claus",
+      "file": "/models/santa.glb",
+      "sourceFile": "raw-assets/santa/base_basic_pbr.glb",
+      "targetHeight": 1.85,
+      "originalBytes": 76070572,
+      "originalMB": 72.55,
+      "optimizedBytes": 3093412,
+      "optimizedMB": 2.95,
+      "reductionPct": 95.9,
+      "trianglesBefore": 1000000,
+      "trianglesAfter": 160000,
+      "meshes": 1,
+      "skins": 1,
+      "texturesBefore": [
+        {
+          "name": "texture_normal",
+          "mime": "image/png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "name": "texture_diffuse",
+          "mime": "image/png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "name": "texture_metallic-texture_roughness",
+          "mime": "image/png",
+          "size": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "index": 0,
+          "name": "human_000052",
+          "channels": 104,
+          "durationSeconds": 2.83,
+          "suggestedRole": "idle"
+        },
+        {
+          "index": 1,
+          "name": "human_000062",
+          "channels": 104,
+          "durationSeconds": 24.7,
+          "suggestedRole": "interact"
+        },
+        {
+          "index": 2,
+          "name": "human_000066",
+          "channels": 104,
+          "durationSeconds": 9.43,
+          "suggestedRole": "celebrate"
+        }
+      ],
+      "roles": {
+        "idle": "human_000052",
+        "interact": "human_000062",
+        "celebrate": "human_000066"
+      }
+    },
+    {
+      "id": "oso-polar",
+      "name": "Oso Polar (Bimbo)",
+      "file": "/models/oso-polar.glb",
+      "sourceFile": "raw-assets/oso-polar/base_basic_pbr.glb",
+      "targetHeight": 1.75,
+      "originalBytes": 99675148,
+      "originalMB": 95.06,
+      "optimizedBytes": 3746832,
+      "optimizedMB": 3.57,
+      "reductionPct": 96.2,
+      "trianglesBefore": 1000000,
+      "trianglesAfter": 198412,
+      "meshes": 1,
+      "skins": 1,
+      "texturesBefore": [
+        {
+          "name": "texture_normal",
+          "mime": "image/png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "name": "texture_diffuse",
+          "mime": "image/png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "name": "texture_metallic-texture_roughness",
+          "mime": "image/png",
+          "size": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "index": 0,
+          "name": "human_000039",
+          "channels": 104,
+          "durationSeconds": 4.03,
+          "suggestedRole": "idle"
+        },
+        {
+          "index": 1,
+          "name": "human_000062",
+          "channels": 104,
+          "durationSeconds": 24.7,
+          "suggestedRole": "interact"
+        },
+        {
+          "index": 2,
+          "name": "human_000066",
+          "channels": 104,
+          "durationSeconds": 9.43,
+          "suggestedRole": "celebrate"
+        }
+      ],
+      "roles": {
+        "idle": "human_000039",
+        "interact": "human_000062",
+        "celebrate": "human_000066"
+      }
+    },
+    {
+      "id": "reno",
+      "name": "Reno (Rodolfo)",
+      "file": "/models/reno.glb",
+      "sourceFile": "raw-assets/reno/base_basic_pbr.glb",
+      "targetHeight": 1.55,
+      "originalBytes": 90613288,
+      "originalMB": 86.42,
+      "optimizedBytes": 2059120,
+      "optimizedMB": 1.96,
+      "reductionPct": 97.7,
+      "trianglesBefore": 1000000,
+      "trianglesAfter": 160000,
+      "meshes": 1,
+      "skins": 1,
+      "texturesBefore": [
+        {
+          "name": "texture_normal",
+          "mime": "image/png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "name": "texture_diffuse",
+          "mime": "image/png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "name": "texture_metallic-texture_roughness",
+          "mime": "image/png",
+          "size": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "index": 0,
+          "name": "canine_000017",
+          "channels": 66,
+          "durationSeconds": 6.43,
+          "suggestedRole": "celebrate"
+        },
+        {
+          "index": 1,
+          "name": "canine_000032",
+          "channels": 66,
+          "durationSeconds": 11.63,
+          "suggestedRole": "idle"
+        },
+        {
+          "index": 2,
+          "name": "canine_000033",
+          "channels": 66,
+          "durationSeconds": 0.53,
+          "suggestedRole": "interact"
+        }
+      ],
+      "roles": {
+        "idle": "canine_000032",
+        "interact": "canine_000033",
+        "celebrate": "canine_000017"
+      }
+    },
+    {
+      "id": "duende",
+      "name": "Duende Postal",
+      "file": "/models/duende.glb",
+      "sourceFile": "raw-assets/duende/base_basic_pbr.glb",
+      "targetHeight": 1.5,
+      "originalBytes": 86980116,
+      "originalMB": 82.95,
+      "optimizedBytes": 2469484,
+      "optimizedMB": 2.36,
+      "reductionPct": 97.2,
+      "trianglesBefore": 1000000,
+      "trianglesAfter": 160000,
+      "meshes": 1,
+      "skins": 1,
+      "texturesBefore": [
+        {
+          "name": "texture_normal",
+          "mime": "image/png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "name": "texture_diffuse",
+          "mime": "image/png",
+          "size": [
+            2048,
+            2048
+          ]
+        },
+        {
+          "name": "texture_metallic-texture_roughness",
+          "mime": "image/png",
+          "size": [
+            2048,
+            2048
+          ]
+        }
+      ],
+      "animations": [
+        {
+          "index": 0,
+          "name": "human_000066",
+          "channels": 104,
+          "durationSeconds": 9.43,
+          "suggestedRole": "celebrate"
+        },
+        {
+          "index": 1,
+          "name": "human_000073",
+          "channels": 104,
+          "durationSeconds": 1.03,
+          "suggestedRole": "idle"
+        }
+      ],
+      "roles": {
+        "idle": "human_000073",
+        "celebrate": "human_000066"
+      }
+    }
+  ]
+}

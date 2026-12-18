@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+.env
+.env.*
+Personajes 3D
+raw-assets
+npm-debug.log*
+.DS_Store
+promo-video
+la-correspondencia-de-santa-promo-*.mp4

@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+:root {
+  --color-sky-top: #1e88e5;
+  --color-sky-mid: #64b5f6;
+  --color-sky-bottom: #e1f5fe;
+  --color-candy-red: #e53935;
+  --color-candy-red-dark: #d32f2f;
+  --color-paper-cream: #fffbf2;
+  --color-paper-warm: #f6ecda;
+  --color-paper-border: #e8dcc6;
+  --color-magic-gold: #ffb300;
+  --color-magic-gold-light: #ffd54f;
+  --color-pine-green: #2e7d32;
+  --color-ink-dark: #2d1b18;
+}
+
+@layer base {
+  html,
+  body {
+    min-height: 100%;
+    overflow-x: clip;
+    color: var(--color-ink-dark);
+    background: linear-gradient(
+      180deg,
+      var(--color-sky-top) 0%,
+      var(--color-sky-mid) 52%,
+      var(--color-sky-bottom) 100%
+    );
+    font-family: var(--font-sans), system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
+.font-handwriting {
+  font-family: var(--font-handwriting), cursive;
+}
+
+.airmail-frame {
+  background: repeating-linear-gradient(
+    -45deg,
+    #e53935 0px,
+    #e53935 14px,
+    #fffbf2 14px,
+    #fffbf2 22px,
+    #1e88e5 22px,
+    #1e88e5 36px,
+    #fffbf2 36px,
+    #fffbf2 44px
+  );
+}
+
+.ruled-paper {
+  background-color: #fffcf6;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 31px,
+    #eadcc5 31px,
+    #eadcc5 32px
+  );
+  line-height: 32px;
+}
+
+.btn-santa-3d {
+  background: linear-gradient(180deg, #ff5252 0%, #e53935 45%, #c62828 100%);
+  box-shadow:
+    0 6px 0 #991b1b,
+    0 12px 24px rgba(183, 28, 28, 0.35),
+    inset 0 2px 2px rgba(255, 255, 255, 0.45);
+}
+
+.btn-santa-3d:hover {
+  filter: brightness(1.04);
+}
+
+.btn-santa-3d:active {
+  transform: translateY(3px);
+  box-shadow:
+    0 3px 0 #991b1b,
+    0 6px 14px rgba(183, 28, 28, 0.28),
+    inset 0 2px 2px rgba(255, 255, 255, 0.45);
+}
+
+@keyframes eq-bounce {
+  0%,
+  100% {
+    transform: scaleY(0.4);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-eq-1 {
+  animation: eq-bounce 0.7s ease-in-out infinite;
+}
+
+.animate-eq-2 {
+  animation: eq-bounce 0.55s ease-in-out 0.15s infinite;
+}
+
+.animate-eq-3 {
+  animation: eq-bounce 0.65s ease-in-out 0.3s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-eq-1,
+  .animate-eq-2,
+  .animate-eq-3,
+  .garland-candle {
+    animation: none;
+  }
+}
+
+@keyframes candle-glow {
+  0%,
+  100% {
+    opacity: 0.86;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.garland-candle {
+  animation: candle-glow 4.6s ease-in-out infinite;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+.santa-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(217, 155, 38, 0.45) rgba(255, 251, 242, 0.3);
+}
+.santa-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.santa-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 251, 242, 0.35);
+  border-radius: 9999px;
+}
+.santa-scroll::-webkit-scrollbar-thumb {
+  background: rgba(217, 155, 38, 0.48);
+  border-radius: 9999px;
+}
+.santa-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(224, 58, 47, 0.65);
+}
